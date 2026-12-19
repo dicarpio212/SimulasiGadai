@@ -1,0 +1,104 @@
+.halamanInteraksi {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.halamanInteraksi .judulDeskripsi {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.halamanInteraksi .judulDeskripsi h1 {
+  font-size: 1.3rem;
+}
+
+.halamanInteraksi .judulDeskripsi p {
+  font-size: 1rem;
+  color: rgb(106, 104, 104);
+}
+
+.halamanInteraksi #formPinjaman {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  overflow-x: hidden;
+}
+
+.halamanInteraksi #formPinjaman label {
+  font-family: sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.halamanInteraksi #formPinjaman input,
+.halamanInteraksi #formPinjaman select {
+  width: 100%;
+  height: 2.4rem;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  border: 1px solid grey;
+  border-radius: 5px;
+  box-sizing: border-box;
+  padding: 0 0.7rem;
+  flex: 0 0 auto;
+}
+
+.halamanInteraksi #formPinjaman select.active {
+  border-radius: 0;
+}
+
+.halamanInteraksi #formPinjaman input:nth-child(2),
+.halamanInteraksi #formPinjaman select {
+  padding: 0 0.3rem;
+}
+
+.halamanInteraksi #formPinjaman input:focus,
+.halamanInteraksi #formPinjaman select:focus {
+  border: 1px solid var(--ijotua);
+  outline: none;
+}
+
+.halamanInteraksi #formPinjaman .choiseButton {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+}
+
+.halamanInteraksi #formPinjaman .choiseButton button {
+  width: auto;
+  padding: 0.7rem 0.9rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+  box-sizing: border-box;
+  border: 1px solid rgba(0, 0, 0, 0);
+}
+
+.halamanInteraksi #formPinjaman .choiseButton button:hover {
+  transform: translateY(-3px);
+  border: 1px solid rgb(36, 35, 35);
+}
+
+.halamanInteraksi #formPinjaman .choiseButton button:nth-child(2) {
+  background-color: var(--ijotua);
+  color: white;
+}
+
+@media (max-width: 500px) {
+  .halamanInteraksi .judulDeskripsi h1 {
+    font-size: 1.1rem;
+  }
+
+  .halamanInteraksi .judulDeskripsi p {
+    font-size: 0.8rem;
+  }
+}
