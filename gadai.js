@@ -1,3 +1,5 @@
+console.log("By Dicaprio, jangan asal klaim apalagi cantumin logo pegadaian sembarangan.")
+
 const pilihantenor = document.querySelectorAll(
   "#simulasiGadai .halamanInteraksi #formPinjaman .jumlahTenor, #simulasiGadai .halamanInteraksi #formPinjaman #jumlahTenor",
 );
