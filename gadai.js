@@ -1,5 +1,4 @@
-console.log("simulasi ini by dicaprio");
-console.log("Enjoy");
+console.log("simulasi ini by dicaprio, jangan merubah atau menaruh link sembarangan");
 
 const pilihantenor = document.querySelectorAll(
   "#simulasiGadai .halamanInteraksi #formPinjaman .jumlahTenor, #simulasiGadai .halamanInteraksi #formPinjaman #jumlahTenor",
@@ -133,7 +132,7 @@ const cekInputTipePinjaman = () => {
       }, 4000);
 
       pilihantenor[0].textContent =
-        "*Cuma bisa diatas 6 bulan dan dibawah 36 bulan egi";
+        "*Cuma bisa diatas 6 bulan dan dibawah 36 bulan";
       pilihantenor[0].style.color = "red";
     }
   }
