@@ -133,7 +133,7 @@ const cekInputTipePinjaman = () => {
       }, 4000);
 
       pilihantenor[0].textContent =
-        "*Cuma bisa diatas 6 bulan dan dibawah 36 bulan";
+        "*Cuma bisa diatas 6 bulan dan dibawah 36 bulan egi";
       pilihantenor[0].style.color = "red";
     }
   }
