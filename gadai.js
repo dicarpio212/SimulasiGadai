@@ -1,4 +1,5 @@
 console.log("simulasi ini by dicaprio");
+console.log("Enjoy");
 
 const pilihantenor = document.querySelectorAll(
   "#simulasiGadai .halamanInteraksi #formPinjaman .jumlahTenor, #simulasiGadai .halamanInteraksi #formPinjaman #jumlahTenor",
