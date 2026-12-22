@@ -366,7 +366,7 @@ formPinjaman.addEventListener("submit", function (e) {
         loadingAnimation.style.display = "none";
         areaScrollBar.style.display = "flex";
         backIcon.style.display = "block";
-      }, 100);
+      }, 7000);
     }, 180);
 
     const [tahun, bulan, tanggal] = tanggalPinjamForm.value.split("-");
