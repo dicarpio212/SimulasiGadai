@@ -337,13 +337,13 @@ const hitungTotalCicilan = (
     totalDapat = pinjaman - biayaAdmin;
     totalCicilan = pinjaman + besaranBunga;
     cicilanBulanan = totalCicilan / (jumlahTenor / 30);
-    tempo = mulaiGadai.add(jumlahTenor, "day").format("DD-MM-YYYY");
+    tempo = mulaiGadai.add(jumlahTenor - 1, "day").format("DD-MM-YYYY");
   } else if (tipeTenor === "hari" && jenisBunga === "per 1") {
     besaranBunga = besaranBunga1Periode * jumlahTenor;
     totalDapat = pinjaman - biayaAdmin;
     totalCicilan = pinjaman + besaranBunga;
     cicilanBulanan = totalCicilan / (jumlahTenor / 30);
-    tempo = mulaiGadai.add(jumlahTenor, "day").format("DD-MM-YYYY");
+    tempo = mulaiGadai.add(jumlahTenor - 1, "day").format("DD-MM-YYYY");
   } else if (tipeTenor === "bulan" && jenisBunga === "per 1") {
     besaranBunga = besaranBunga1Periode * jumlahTenor;
     totalDapat = pinjaman - biayaAdmin;
